@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Bliss Bowl — Premium Dry Fruit Laddus</title>
+  <meta name="description" content="The Bliss Bowl — handmade premium dry fruit laddus. Healthy, natural, delicious." />
+
+  <style>
+    :root{
+      --bg:#070606; /* near black */
+      --card:#0f0e0e;
+      --gold:#D4A056; /* brand gold */
+      --muted:#c9b89a;
+      --white:#ffffff;
+      --accent:#FFCC8F;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, Arial, Helvetica, sans-serif;background:var(--bg);color:var(--muted);-webkit-font-smoothing:antialiased}
+
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 28px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent)}
+    .logo{font-weight:800;color:var(--gold);font-size:22px;letter-spacing:0.6px}
+    nav a{margin-left:16px;color:var(--muted);text-decoration:none;font-weight:600}
+
+    .container{max-width:1100px;margin:30px auto;padding:0 20px}
+
+    /* HERO */
+    .hero{
+      position:relative;border-radius:14px;overflow:hidden;margin-bottom:26px;
+      background-image:linear-gradient(180deg,rgba(7,6,6,0.55),rgba(7,6,6,0.55)), url('https://images.unsplash.com/photo-1604908177222-4256e5d8b2f8?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;background-position:center;padding:56px 36px;color:var(--white);
+    }
+    .hero h1{font-size:42px;margin:0 0 10px;color:var(--gold);letter-spacing:0.4px}
+    .hero p{max-width:720px;color:#efe6d8;font-size:16px;margin:0 0 18px}
+    .hero .cta{display:flex;gap:12px}
+    .btn{display:inline-block;background:var(--gold);color:#081010;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:800}
+    .btn-ghost{background:transparent;border:2px solid rgba(212,160,86,0.18);color:var(--muted);padding:10px 16px;border-radius:10px}
+
+    /* Posters */
+    .posters{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:20px}
+    .poster{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .poster img{width:100%;height:180px;object-fit:cover;border-radius:10px}
+    .poster h4{margin:10px 0 6px;color:var(--gold)}
+    .poster p{margin:0;color:#d9c9b0}
+
+    /* Sections */
+    section{margin-bottom:28px}
+    .card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+
+    /* Product */
+    .product{display:flex;gap:18px;align-items:center}
+    .product img{width:150px;height:150px;object-fit:cover;border-radius:12px}
+    .product h3{color:var(--gold);margin:0}
+    .product p{margin:6px 0;color:#d8cda8}
+
+    /* Form */
+    label{display:block;color:#e9dcc2;font-weight:700;font-size:14px}
+    input,textarea,select{width:100%;padding:12px;margin:8px 0 16px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:#0c0b0b;color:var(--muted)}
+    textarea{min-height:110px}
+
+    footer{padding:24px;text-align:center;color:#a89b86}
+
+    @media(max-width:800px){.hero h1{font-size:28px}.product{flex-direction:column}.hero{padding:28px}}
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">The Bliss Bowl</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#posters">Posters</a>
+      <a href="#order">Order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- HERO BANNER -->
+    <section id="home" class="hero">
+      <h1>Luxury Dry Fruit Laddus — Handcrafted Delights</h1>
+      <p>Small-batch laddus made with premium almonds, cashews and dates. Elegant packaging — perfect for gifts and special moments.</p>
+      <div class="cta">
+        <a class="btn" href="#order">Order Now</a>
+        <a class="btn-ghost" href="#posters">View Posters</a>
+      </div>
+    </section>
+
+    <!-- POSTERS / PROMO -->
+    <section id="posters">
+      <h2 style="color:var(--gold)">Featured Posters</h2>
+      <div class="posters">
+        <div class="poster card">
+          <img src="https://images.unsplash.com/photo-1542444459-db6b939b3b7f?q=80&w=1200&auto=format&fit=crop" alt="laddu poster 1">
+          <h4>Festive Gift Pack</h4>
+          <p>Beautifully boxed laddus — ready to present.</p>
+        </div>
+
+        <div class="poster card">
+          <img src="https://images.unsplash.com/photo-1505250469679-203ad9ced0cb?q=80&w=1200&auto=format&fit=crop" alt="laddu poster 2">
+          <h4>Signature Collection</h4>
+          <p>Handmade with the finest dry fruits.</p>
+        </div>
+
+        <div class="poster card">
+          <img src="https://images.unsplash.com/photo-1604908177222-4256e5d8b2f8?q=80&w=1200&auto=format&fit=crop" alt="laddu poster 3">
+          <h4>Luxury Packaging</h4>
+          <p>Premium presentation for every occasion.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS (no prices) -->
+    <section id="products">
+      <h2 style="color:var(--gold)">Our Product</h2>
+      <div class="card product">
+        <img src="https://images.unsplash.com/photo-1604908177222-4256e5d8b2f8?q=80&w=900&auto=format&fit=crop" alt="Dry Fruit Laddus">
+        <div>
+          <h3>Dry Fruit Laddus</h3>
+          <p>Made from premium almonds, cashews and dates. No preservatives — freshly handmade in small batches.</p>
+          <div style="margin-top:12px">
+            <a class="btn" href="#order">Order Inquiry</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORDER FORM (UI) -->
+    <section id="order">
+      <h2 style="color:var(--gold)">Order Inquiry</h2>
+      <div class="card" style="max-width:680px;margin:auto">
+        <form id="leadForm">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Your name" />
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" required placeholder="Mobile number with country code" />
+
+          <label for="city">City</label>
+          <input id="city" name="city" type="text" required placeholder="Your city" />
+
+          <label for="product">Product</label>
+          <select id="product" name="product" required>
+            <option value="Dry Fruit Laddus">Dry Fruit Laddus</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Any notes or custom request"></textarea>
+
+          <button type="submit" class="btn" style="width:100%">Submit Inquiry</button>
+        </form>
+
+        <p id="formStatus" style="text-align:center;color:var(--muted);margin-top:12px"></p>
+      </div>
+
+      <script>
+        // Current behaviour: UI-only. Will be wired to API Gateway later.
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+          e.preventDefault();
+          // simple client-side validation
+          var name = document.getElementById('name').value.trim();
+          var phone = document.getElementById('phone').value.trim();
+          if(!name || !phone){
+            document.getElementById('formStatus').textContent = 'Please enter name and phone.';
+            return;
+          }
+          document.getElementById('formStatus').textContent = 'Thank you! We received your details and will contact you shortly.';
+          // future: send to API endpoint via fetch()
+        });
+      </script>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 style="color:var(--gold)">Contact</h2>
+      <div class="card" style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div>
+          <h4 style="color:var(--muted);margin:0 0 6px">WhatsApp</h4>
+          <p style="margin:0 0 8px;color:#e9dcc2">+91 99999 99999</p>
+
+          <h4 style="color:var(--muted);margin:12px 0 6px">Email</h4>
+          <p style="margin:0 0 8px;color:#e9dcc2">hello@theblissbowl.in</p>
+        </div>
+        <div>
+          <h4 style="color:var(--muted);margin:0 0 6px">Instagram</h4>
+          <p style="margin:0 0 8px;color:#e9dcc2">@theblissbowl</p>
+
+          <h4 style="color:var(--muted);margin:12px 0 6px">Delivery</h4>
+          <p style="margin:0 0 8px;color:#e9dcc2">PAN India • Local pickup available</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © <span id="year"></span> The Bliss Bowl — All rights reserved
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

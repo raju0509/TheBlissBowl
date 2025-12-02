@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Bliss Bowl — Premium Dry Fruit Laddus</title>
+  <meta name="description" content="The Bliss Bowl — handcrafted premium dry fruit laddus. Healthy, natural, delicious." />
+
+  <style>
+    :root{--accent:#D69E2E;--accent-2:#F6E05E;--bg:#fff8ef;--text:#2b2b2b;--muted:#6b6b6b}
+    body{margin:0;font-family:Inter,Arial;background:#fff8ef;color:var(--text)}
+    header{padding:20px;display:flex;justify-content:space-between;align-items:center;background:white;box-shadow:0 2px 5px rgba(0,0,0,0.05)}
+    .logo{font-weight:700;color:var(--accent);font-size:22px}
+    nav a{margin-left:16px;color:var(--text);text-decoration:none;font-weight:600}
+    .container{max-width:1100px;margin:auto;padding:20px}
+    h2{margin-top:0}
+
+    /* Button */
+    .btn{
+      display:inline-block;background:var(--accent);color:white;
+      padding:12px 18px;border-radius:10px;text-decoration:none;
+      font-weight:700;text-align:center;
+    }
+
+    /* Cards */
+    .card{
+      background:white;padding:18px;border-radius:14px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.06);
+      margin-bottom:20px;
+    }
+
+    /* Product */
+    .product{display:flex;gap:16px;align-items:center}
+    .product img{width:140px;height:140px;object-fit:cover;border-radius:12px}
+
+    /* Form */
+    input,textarea,select{
+      width:100%;padding:10px;margin:6px 0 14px 0;
+      border-radius:8px;border:1px solid #ccc;font-size:15px;
+    }
+
+    footer{text-align:center;padding:20px;color:var(--muted);margin-top:40px}
+
+    @media(max-width:700px){
+      .product{flex-direction:column;text-align:center}
+      .product img{width:120px;height:120px}
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">The Bliss Bowl</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#order">Order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <section id="home" class="card">
+      <h1 style="font-size:32px;color:var(--accent)">Premium Dry Fruit Laddus</h1>
+      <p style="color:var(--muted);font-size:16px">
+        Handmade with almonds, cashews, dates & ghee.  
+        Fresh, healthy, and perfect for gifting.
+      </p>
+      <a class="btn" href="#order">Order Now</a>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products">
+      <h2>Our Products</h2>
+
+      <div class="card product">
+        <img src="https://images.unsplash.com/photo-1604908177222-4256e5d8b2f8?q=80&w=800&auto=format&fit=crop" />
+        <div>
+          <h3>Dry Fruit Laddus</h3>
+          <p style="color:var(--muted)">Almonds • Cashews • Dates • Ghee</p>
+          <strong>250g • ₹349</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About The Bliss Bowl</h2>
+      <div class="card">
+        <p style="color:var(--muted);line-height:1.6">
+          At The Bliss Bowl, we craft premium laddus using natural ingredients—  
+          no refined sugar, no preservatives. Every laddu is handmade with care  
+          to deliver great taste and health in every bite.
+        </p>
+      </div>
+    </section>
+
+    <!-- ORDER FORM -->
+    <section id="order">
+      <h2>Order Inquiry Form</h2>
+
+      <div class="card" style="max-width:520px;margin:auto">
+        <form id="leadForm">
+
+          <label>Name</label>
+          <input type="text" name="name" required />
+
+          <label>Phone</label>
+          <input type="text" name="phone" required />
+
+          <label>City</label>
+          <input type="text" name="city" required />
+
+          <label>Product</label>
+          <select name="product" required>
+            <option value="Dry Fruit Laddus">Dry Fruit Laddus</option>
+          </select>
+
+          <label>Message</label>
+          <textarea name="message" rows="4"></textarea>
+
+          <button class="btn" type="submit" style="width:100%">Submit Inquiry</button>
+
+        </form>
+
+        <p id="formStatus" style="text-align:center;color:var(--muted);margin-top:10px"></p>
+      </div>
+
+      <script>
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+          e.preventDefault();
+          document.getElementById('formStatus').textContent =
+            "Thank you! We received your details and will contact you shortly.";
+        });
+      </script>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>WhatsApp: +917093643252</p>
+        <p>Email: hello@theblissbowl.in</p>
+        <p>Instagram: @theblissbowl</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © <span id="year"></span> The Bliss Bowl — All rights reserved
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
